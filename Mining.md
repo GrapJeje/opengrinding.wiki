@@ -1,3 +1,4 @@
+[Terug](Home)
 # Mining
 Wel één van de meest bekende grinding methodes van Minetopia. Lekker ores hakken en daarmee geld te verdienen. Bij OpenGrinding is het zo gemaakt dat jij als admin precies kan instellen hoe en wat je wilt.
 
