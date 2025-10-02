@@ -5,6 +5,6 @@ Deze plugin voegt verschillende grindingmethodes en banen toe, zodat spelers aut
 
 ## Table of Content
 - [Config](Config)
-- [Dependecies](Dependecies)
+- [Dependencies](Dependencies)
 ### Jobs
 - [Mining](Mining)
