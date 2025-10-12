@@ -1,0 +1,64 @@
+[Terug](Home)
+# Fishing
+Met OpenGrinding breng je een realistische en volledig aanpasbare viservaring naar jouw Minetopia-server. Jij bepaalt welke vissen er gevangen kunnen worden, welke beloningen daaraan gekoppeld zijn en hoe spelers hun winst opbouwen.
+
+## Game Flow
+
+```mermaid
+flowchart TD
+    A[Start: Koop hengel] --> B[Navigatie naar een visplek]
+    B --> C[Speler gooit hengel uit]
+    C --> D{Staat speler in visregio met correcte value?}
+    D -- Nee --> X[Eindpunt: Geen vis gevangen]
+    D -- Ja --> E[Wacht op beet]
+    E --> F[Trek hengel binnen]
+    F --> G{Minigames ingeschakeld?}
+    G -- Ja --> H{Heeft speler de minigame gewonnen?}
+    H -- Nee --> X
+    H -- Ja --> I[Bepaal vangst via regio value en loottables]
+    G -- Nee --> I
+    I --> J[Verkoop vis bij NPC of speler shop - afhankelijk van admin instelling]
+    I --> K{Breekt de vishengel?}
+    K -- Ja --> L[Koop nieuwe hengel bij shop of speler winkel]
+    K -- Nee --> M[Doorgaan met vissen]
+    J --> M
+    L --> M
+    M --> B
+```
+
+## De job config
+Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main/src/main/resources/default/fishing.yml)
+
+### 1. Algemene instellingen
+| Setting | Waarde | Beschrijving |
+|-|-|-|
+| enabled | true | Zet de job aan of uit |
+| enable-games | true | Bepaal of de speler een minigame krijg voor de vangst |
+
+### 2. Economy instellingen
+
+#### Verkoop
+
+| Setting | Waarde | Beschrijving |
+|-|-|-|
+| economy.sell.enabled | true | Zet verkopen aan/uit |
+| economy.sell.open-buy-shop | true | Open de buy-shop automatisch bij /sell commando |
+
+#### Kopen
+
+| Setting | Waarde | Beschrijving |
+|-|-|-|
+| economy.buy.enabled | true | Zet kopen aan/uit |
+
+#### Voorbeeld YAML Config
+```yaml
+enabled: true
+enable-games: true
+
+economy:
+  sell:
+    enabled: true
+    open-buy-shop: true
+  buy:
+    enabled: true
+
