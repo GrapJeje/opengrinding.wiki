@@ -4,11 +4,6 @@ Wel één van de meest bekende grinding methodes van Minetopia. Lekker ores hakk
 
 ## Game Flow
 
-# Mining
-Wel één van de meest bekende grinding methodes van Minetopia. Lekker ores hakken en daarmee geld verdienen. Bij OpenGrinding is het zo gemaakt dat jij als admin precies kan instellen hoe en wat je wilt.
-
-## Game Flow
-
 ```mermaid
 flowchart TD
     A[Start: Speler kiest Mining Job] --> B[Koop pickaxe]
@@ -92,7 +87,7 @@ Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main
 
 ---
 
-#### Voorbeeld YAML Config
+### Voorbeeld YAML Config
 ```yaml
 enabled: true
 
