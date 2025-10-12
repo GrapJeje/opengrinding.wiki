@@ -50,6 +50,8 @@ Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main
 |-|-|-|
 | economy.buy.enabled | true | Zet kopen aan/uit |
 
+---
+
 #### Voorbeeld YAML Config
 ```yaml
 enabled: true
