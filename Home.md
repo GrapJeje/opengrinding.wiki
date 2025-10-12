@@ -9,3 +9,4 @@ Deze plugin voegt verschillende grindingmethodes en banen toe, zodat spelers aut
 - [Regions](Regions)
 ### Jobs
 - [Mining](Mining)
+- [Fishing](Fishing)
