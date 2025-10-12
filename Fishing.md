@@ -52,7 +52,7 @@ Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main
 
 ---
 
-#### Voorbeeld YAML Config
+### Voorbeeld YAML Config
 ```yaml
 enabled: true
 enable-games: true
