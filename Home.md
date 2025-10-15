@@ -10,3 +10,4 @@ Deze plugin voegt verschillende grindingmethodes en banen toe, zodat spelers aut
 ### Jobs
 - [Mining](Mining)
 - [Fishing](Fishing)
+- [Lumber](Lumber)
