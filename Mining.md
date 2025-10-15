@@ -21,7 +21,7 @@ flowchart TD
 ```
 
 ## De job config
-Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main/src/main/resources/default/mining.yml)
+Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main/src/main/resources/default/jobs/mining.yml)
 
 ### 1. Algemene instellingen
 
