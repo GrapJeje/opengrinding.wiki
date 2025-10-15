@@ -2,4 +2,4 @@
 
 @GrapJeje (Jason) 
 
-[LICENSE](https://github.com/GrapJeje/opengrinding/blob/main/LICENSE)
+[LICENSE](https://github.com/GrapJeje/opengrinding/blob/main/LICENSE) [Home](Home)
