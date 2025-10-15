@@ -27,7 +27,7 @@ flowchart TD
 ```
 
 ## De job config
-Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main/src/main/resources/default/fishing.yml)
+Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main/src/main/resources/default/jobs/fishing.yml)
 
 ### 1. Algemene instellingen
 | Setting | Waarde | Beschrijving |
