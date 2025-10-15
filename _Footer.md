@@ -1,0 +1,1 @@
+![OpenGrinding Logo](https://github.com/GrapJeje/opengrinding/blob/main/OPenGrinding-minecraft-text.png)
