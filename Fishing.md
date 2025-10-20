@@ -32,8 +32,8 @@ Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main
 ### 1. Algemene instellingen
 | Setting | Waarde | Beschrijving |
 |-|-|-|
-| enabled | true | Zet de job aan of uit |
-| enable-games | true | Bepaal of de speler een minigame krijg voor de vangst |
+| enabled | boolean | Zet de job aan of uit |
+| enable-games | boolean | Bepaal of de speler een minigame krijg voor de vangst |
 
 ### 2. Economy instellingen
 
@@ -41,14 +41,14 @@ Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main
 
 | Setting | Waarde | Beschrijving |
 |-|-|-|
-| economy.sell.enabled | true | Zet verkopen aan/uit |
-| economy.sell.open-buy-shop | true | Open de buy-shop automatisch bij /sell commando |
+| economy.sell.enabled | boolean | Zet verkopen aan/uit |
+| economy.sell.open-buy-shop | boolean | Open de buy-shop automatisch bij /sell commando |
 
 #### Kopen
 
 | Setting | Waarde | Beschrijving |
 |-|-|-|
-| economy.buy.enabled | true | Zet kopen aan/uit |
+| economy.buy.enabled | boolean | Zet kopen aan/uit |
 
 ---
 
