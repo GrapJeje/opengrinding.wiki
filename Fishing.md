@@ -52,6 +52,21 @@ Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main
 
 ---
 
+### Fishes
+
+| Fish | Cash | Tokens |
+|-|-|-|
+|Cod|3.0|0.3|
+|Salmon|5.0|0.5|
+|Tropical Fish|35.0|3.5|
+
+### Rods
+| Rod | Cash | Tokens |
+|-|-|-|
+|Fishing Rod|200.0|20.0|
+
+---
+
 ### Voorbeeld YAML Config
 ```yaml
 enabled: true
@@ -63,4 +78,25 @@ economy:
     open-buy-shop: true
   buy:
     enabled: true
+
+fishes:
+  cod:
+    sell-price: # Per KG
+      cash: 3.0
+      tokens: 0.3
+  salmon:
+    sell-price:
+      cash: 5.0
+      tokens: 0.5
+  tropical_fish:
+    sell-price:
+      cash: 35.0
+      tokens: 3.5
+
+rods:
+  fishing_rod:
+    price:
+      cash: 200.0
+      tokens: 20.0
+```
 
