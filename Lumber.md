@@ -27,7 +27,7 @@ Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main
 
 | Setting | Waarde | Beschrijving |
 |-|-|-|
-| enabled | true | Zet de job aan of uit |
+| enabled | boolean | Zet de job aan of uit |
 
 ### 2. Economy instellingen
 
@@ -35,14 +35,14 @@ Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main
 
 | Setting              | Waarde | Beschrijving |
 |---------------------|--------|-------------|
-| economy.sell.enabled | true   | Zet verkopen aan/uit |
-| economy.sell.open-buy-shop | true | Open de buy-shop automatisch bij /sell commando |
+| economy.sell.enabled | boolean | Zet verkopen aan/uit |
+| economy.sell.open-buy-shop | boolean | Open de buy-shop automatisch bij /sell commando |
 
 #### Kopen
 
 | Setting | Waarde | Beschrijving |
 |-|-|-|
-| economy.buy.enabled | true | Zet kopen aan/uit |
+| economy.buy.enabled | boolean | Zet kopen aan/uit |
 
 ---
 
@@ -79,9 +79,9 @@ Vind de default config [HIER](https://github.com/GrapJeje/opengrinding/blob/main
 
 | Setting          | Waarde | Beschrijving |
 |-----------------|--------|-------------|
-| level.max        | 40     | Max level dat spelers kunnen bereiken |
-| level.formula    | (100 * level) + ((level / 5) * 50) | Baseline XP per level |
-| level.overrides  | 0:0, 1:0, 2:0, 10:5000 | Specifieke XP per level, overschrijft de formule |
+| level.max        | int     | Max level dat spelers kunnen bereiken |
+| level.formula    | string | Baseline XP per level |
+| level.overrides  | map<int, int> | Specifieke XP per level, overschrijft de formule |
 
 - **formula:** bepaalt de benodigde XP voor elk level.  
 - **overrides:** gebruik je om specifieke levels exact in te stellen.
