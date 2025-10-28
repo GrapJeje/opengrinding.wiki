@@ -31,3 +31,5 @@ Het commando is `grindingregion`.
 |-|-|-|
 | Mining | Om in te stellen waar de speler ores kan hakken | Nee |
 | Vissen | Om in te stellen waar de speler mag vissen, en welke loottable hij heeft | Ja  |
+| Lumber | Om in te stellen waar de speler hout kan hakken | Nee |
+| Mailman | Om in te stellen waar de speler pakketjes kan bezorgen | Ja |
